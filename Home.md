@@ -1,16 +1,3 @@
-[![](https://jitpack.io/v/MrNavaStar/SQLib.svg)](https://jitpack.io/#MrNavaStar/SQLib)
-[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://GitHub.com/Naereen/StrapDown.js/graphs/commit-activity)\
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
-[![MIT license](https://img.shields.io/badge/License-MIT-blue.svg)](https://lbesson.mit-license.org/)
-
-# SQLib
-A simple fabric based sql wrapper made with a focus on minecraft use cases
-
-# Important Note:
-This library is not a full fledged sql wrapper, and does not provide full access to many sql features. 
-The main focus of this library is to provide an easy and simple way to store data in your mods.
-If you are looking for a more advanced database I recommend taking a look at something like [Nitrite](https://github.com/nitrite/nitrite-java).
-
 # Setup
 The library first needs to be included into your project. The simplest way to do this is through [Jitpack](https://jitpack.io/).
 In you build.gradle make sure to include:
